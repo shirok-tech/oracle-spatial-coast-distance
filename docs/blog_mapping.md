@@ -10,6 +10,7 @@
 | SPATIAL_AUTHORの有効化 | sql/00_spatial_user.sql |
 | 初回のDB作成〜色分け用ビュー | sql/01〜04 |
 | 最終件数・区分確認／次回CSV | sql/05〜06 |
+| 取得範囲／同距離候補の確認 | sql/07、sql/08 |
 | レビュー時に実行した03〜06 | legacy/に同名で保存 |
 
 記事中の旧`01_setup.sql`・`02_coast_distance.sql`と、今回の初回版SQLは番号だけで対応付けないでください。記事のSQLとファイルのCREATEを二重実行しません。

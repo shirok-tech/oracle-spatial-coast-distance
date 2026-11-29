@@ -1,6 +1,6 @@
 {
   "package": "oracle-spatial-coast-distance",
-  "release": "2026-11-17",
+  "release": "2026-11-29",
   "files": [
     {
       "path": ".gitignore",
@@ -8,7 +8,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "acb6c6fd540c55f120cca6b623dfea9ce7dd296ff694daab162b675bcb260de5"
+      "sha256": "07c2f8a2cdfac35b9b60e940b83bbcd0d10a6207793745311686fc558b3f48c9"
     },
     {
       "path": "convert_gsi_coastline.py",
@@ -24,7 +24,7 @@
     },
     {
       "path": "docs/blog_mapping.md",
-      "sha256": "55ee703a6374c70c0d26a643bdb00f3e7b48ffc6ef2bf45b0751d0e05563dcfd"
+      "sha256": "14e76c785c88f0989de52ff3a411eb90df220e75a53c8d2b15a7441fab81c0fa"
     },
     {
       "path": "docs/data_sources.md",
@@ -40,7 +40,7 @@
     },
     {
       "path": "docs/validation.md",
-      "sha256": "af29d24f36ccc0f53a0ac594fa353dc8747ba92830aabaab034248e567cd7887"
+      "sha256": "ce7364bbdad512fce56322cd36f0207ec75c8fc614229729eb8cd988e3324bad"
     },
     {
       "path": "legacy/03_review_diagnostics.sql",
@@ -76,27 +76,43 @@
     },
     {
       "path": "sql/01_setup.sql",
-      "sha256": "56ea7fa7242ac223a986c4c4200bb5fdbb571e2852dde8151c2fabf1cabf37fa"
+      "sha256": "2034f872ace218963ab50f344592799bfa2a47eec7ecc155b5fc211a642bff80"
     },
     {
       "path": "sql/02_repair_candidates.sql",
-      "sha256": "6757b22012fdb249a26ba2c89e27a349c46901817a241a7f8235269d41881672"
+      "sha256": "c2890c4f3a9af7a4a8d133470578900d97be94371255578662b9d705b2622a63"
     },
     {
       "path": "sql/03_calculate_and_verify.sql",
-      "sha256": "105ce3fa622f5e3e3f87bba29023a06b16323710b97ffbd5a52504135a397763"
+      "sha256": "8ae31f6ac28f17471fedddebc5b204d72ff62e4117d54a87c9b42db4dd5deff4"
     },
     {
       "path": "sql/04_publish_results.sql",
-      "sha256": "bfa45234ccc27e9b614520743c803421e83fdb648969ae38139f85d1de63456d"
+      "sha256": "8b3c80bb015a429e9ec516ed816c28de53681938ec7b1fd470dbeabd4e8afda7"
     },
     {
       "path": "sql/05_verify_results.sql",
-      "sha256": "9bbc57acb7ead616b53e4eda5fefdd06df61f365ff1a0a448e4e0c68e94d73da"
+      "sha256": "96c3a2f3a8affc2e3cce85fc1a9e9c52f3c3d41d7ce3e676fb65cacea4a8b98b"
     },
     {
       "path": "sql/06_export_results.sql",
       "sha256": "e9220a08d6f2c90a2b314cdf2da4a8b9f41c1c09e3cc6e996331badf2bb0deec"
+    },
+    {
+      "path": "sql/07_check_extent.sql",
+      "sha256": "0b7ff1a77769d8f4b12a1af5af4e931c9840753da4ab80bc8d8873cd31221c4e"
+    },
+    {
+      "path": "sql/08_check_nearest_ties.sql",
+      "sha256": "5090b0cef129f6aadd2a1116622395a97b2e89a1506cb60a0cdf11c7c57f96d1"
+    },
+    {
+      "path": "tests/expected/extent.csv",
+      "sha256": "4f43e173aec03a235e0c9553ccfbc5f06ab1f3df1638e8100b760e40958b286f"
+    },
+    {
+      "path": "tests/expected/nearest_ties.csv",
+      "sha256": "f93be7a434d81259dda7c8e5cc60ed413b16378095334c8f9d14b6f9001317ee"
     },
     {
       "path": "tests/test_preprocessing.py",
