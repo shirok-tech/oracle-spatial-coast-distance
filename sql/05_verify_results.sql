@@ -1,5 +1,5 @@
 -- GitHub公開用の初回実行版。新規の検証用スキーマで番号順に実行。
--- 実行済み追補SQLから再構成。初回版全体のOracle実機通し実行は未確認。
+-- 2026-11-28: 初回用01〜05の実行ログで完了と受入条件の合格を確認。
 -- SQLcl/SQL*Plus: リポジトリ直下から @sql/05_verify_results.sql
 -- エラー時は停止。DDLで作成済みの表はROLLBACKしても残ります。
 SET ECHO ON
@@ -17,7 +17,7 @@ BEGIN
   END IF;
 END;
 /
--- SELECTのみ。初回版と06適用済み環境の両方で使用可能。
+-- SELECTのみ。表・ビュー・メタデータは変更しません。
 
 SELECT USER AS LOGIN_USER,SYS_CONTEXT('USERENV','CURRENT_SCHEMA') AS CURRENT_SCHEMA FROM DUAL;
 SELECT COUNT(*) AS TOTAL_ROWS,COUNT(DISTINCT COAST_ID) AS DISTINCT_IDS,

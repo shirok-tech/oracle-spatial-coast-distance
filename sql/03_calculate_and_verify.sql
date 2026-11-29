@@ -1,5 +1,5 @@
 -- GitHub公開用の初回実行版。新規の検証用スキーマで番号順に実行。
--- 実行済み追補SQLから再構成。初回版全体のOracle実機通し実行は未確認。
+-- 2026-11-28: 初回用01〜05の実行ログで完了と受入条件の合格を確認。
 -- SQLcl/SQL*Plus: リポジトリ直下から @sql/03_calculate_and_verify.sql
 -- エラー時は停止。DDLで作成済みの表はROLLBACKしても残ります。
 SET ECHO ON
